@@ -1,0 +1,68 @@
+May 11, 2026 5:15:24 PM com.streaming.streamingserver.LoadBalancer <init>
+INFO: Load Balancer initialized with 3 backends
+May 11, 2026 5:15:24 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Starting Load Balancer on port 5000
+May 11, 2026 5:15:24 PM com.streaming.streamingserver.LoadBalancer$1 run
+INFO: Background video generation started...
+May 11, 2026 5:15:24 PM com.streaming.streamingserver.LoadBalancer startBackendServer
+INFO: Backend server started on port 5001
+May 11, 2026 5:15:24 PM com.streaming.streamingserver.LoadBalancer$1 run
+INFO: Background video generation finished. Total videos: 15
+May 11, 2026 5:15:26 PM com.streaming.streamingserver.LoadBalancer startBackendServer
+INFO: Backend server started on port 5002
+May 11, 2026 5:15:28 PM com.streaming.streamingserver.LoadBalancer startBackendServer
+INFO: Backend server started on port 5003
+May 11, 2026 5:15:30 PM com.streaming.streamingserver.LoadBalancer start
+INFO: All backend servers launched. Waiting for them to initialize...
+May 11, 2026 5:15:33 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Load Balancer ready to accept connections on port 5000
+May 11, 2026 5:15:33 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Load Balancer accepting connections on port 5000
+May 11, 2026 5:15:34 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5001 (conn: 0)
+May 11, 2026 5:15:34 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5001
+May 11, 2026 5:15:34 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:03 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5002 (conn: 0)
+May 11, 2026 5:16:03 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5002
+May 11, 2026 5:16:03 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:08 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5003 (conn: 0)
+May 11, 2026 5:16:08 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5003
+May 11, 2026 5:16:08 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:11 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5001 (conn: 1)
+May 11, 2026 5:16:11 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5001
+May 11, 2026 5:16:12 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5002 (conn: 1)
+May 11, 2026 5:16:12 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5002
+May 11, 2026 5:16:12 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:14 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:16 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5003 (conn: 1)
+May 11, 2026 5:16:16 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5003
+May 11, 2026 5:16:19 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:43 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5001 (conn: 2)
+May 11, 2026 5:16:43 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5001
+May 11, 2026 5:16:43 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1
+May 11, 2026 5:16:44 PM com.streaming.streamingserver.LoadBalancer start
+INFO: Routing client /127.0.0.1 -> localhost:5002 (conn: 2)
+May 11, 2026 5:16:44 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy started: /127.0.0.1 <-> 5002
+May 11, 2026 5:16:44 PM com.streaming.streamingserver.LoadBalancer$ControlProxy run
+INFO: ControlProxy finished for /127.0.0.1

@@ -1,0 +1,162 @@
+May 08, 2026 7:36:04 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 56.9646068176 Mbps
+May 08, 2026 7:36:53 PM com.streaming.streamingclient.ClientGUI$5 run
+WARNING: Error fetching videos
+javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake
+	at java.base/sun.security.ssl.SSLSocketImpl.handleEOF(SSLSocketImpl.java:1715)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1515)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1422)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at com.streaming.streamingclient.ServerConnection.createSocket(ServerConnection.java:34)
+	at com.streaming.streamingclient.ServerConnection.requestVideos(ServerConnection.java:45)
+	at com.streaming.streamingclient.ClientGUI$5.run(ClientGUI.java:222)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.io.EOFException: SSL peer shut down incorrectly
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:494)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1507)
+	... 7 more
+
+May 08, 2026 7:37:39 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 53.4102126576 Mbps
+May 08, 2026 10:51:21 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 52.2394320584 Mbps
+May 08, 2026 11:04:33 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 61.163747721600004 Mbps
+May 08, 2026 11:08:54 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 56.0099352344 Mbps
+May 08, 2026 11:39:45 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 54.5316778264 Mbps
+May 09, 2026 1:56:16 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 60.0301130672 Mbps
+May 09, 2026 1:56:22 AM com.streaming.streamingclient.ClientGUI$5 run
+WARNING: Error fetching videos
+javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake
+	at java.base/sun.security.ssl.SSLSocketImpl.handleEOF(SSLSocketImpl.java:1715)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1515)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1422)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at com.streaming.streamingclient.ServerConnection.createSocket(ServerConnection.java:34)
+	at com.streaming.streamingclient.ServerConnection.requestVideos(ServerConnection.java:45)
+	at com.streaming.streamingclient.ClientGUI$5.run(ClientGUI.java:223)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.io.EOFException: SSL peer shut down incorrectly
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:494)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1507)
+	... 7 more
+
+May 09, 2026 1:56:48 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 56.0436130408 Mbps
+May 09, 2026 1:56:50 AM com.streaming.streamingclient.ClientGUI$5 run
+WARNING: Error fetching videos
+javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake
+	at java.base/sun.security.ssl.SSLSocketImpl.handleEOF(SSLSocketImpl.java:1715)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1515)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1422)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at com.streaming.streamingclient.ServerConnection.createSocket(ServerConnection.java:34)
+	at com.streaming.streamingclient.ServerConnection.requestVideos(ServerConnection.java:45)
+	at com.streaming.streamingclient.ClientGUI$5.run(ClientGUI.java:223)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.io.EOFException: SSL peer shut down incorrectly
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:494)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1507)
+	... 7 more
+
+May 09, 2026 11:17:50 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 59.974319010399995 Mbps
+May 09, 2026 11:21:28 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 44.8684638424 Mbps
+May 09, 2026 11:29:37 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 60.844331616800005 Mbps
+May 09, 2026 11:32:49 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 60.611329479999995 Mbps
+May 09, 2026 11:40:04 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 56.5193909176 Mbps
+May 09, 2026 11:40:33 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 60.423597205600004 Mbps
+May 09, 2026 1:29:15 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 58.673903616 Mbps
+May 09, 2026 4:21:09 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 60.9592907496 Mbps
+May 09, 2026 4:25:34 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 56.2314519376 Mbps
+May 09, 2026 4:33:12 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 59.957172468 Mbps
+May 09, 2026 4:36:35 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 58.4002227792 Mbps
+May 09, 2026 4:46:08 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 45.1413011896 Mbps
+May 10, 2026 7:27:31 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 56.447130072 Mbps
+May 11, 2026 11:14:11 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 54.62755926 Mbps
+May 11, 2026 11:14:16 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 57.9804257672 Mbps
+May 11, 2026 11:17:06 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 55.623685431999995 Mbps
+May 11, 2026 11:17:17 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 55.3520818208 Mbps
+May 11, 2026 11:37:47 AM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 58.760212944799996 Mbps
+May 11, 2026 12:01:41 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 59.1663704328 Mbps
+May 11, 2026 4:50:32 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 61.194981032799994 Mbps
+May 11, 2026 4:50:35 PM com.streaming.streamingclient.ClientGUI$5 run
+WARNING: Error fetching videos
+javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake
+	at java.base/sun.security.ssl.SSLSocketImpl.handleEOF(SSLSocketImpl.java:1715)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1515)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1422)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at com.streaming.streamingclient.ServerConnection.createSocket(ServerConnection.java:33)
+	at com.streaming.streamingclient.ServerConnection.requestVideos(ServerConnection.java:45)
+	at com.streaming.streamingclient.ClientGUI$5.run(ClientGUI.java:218)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.io.EOFException: SSL peer shut down incorrectly
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:494)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1507)
+	... 7 more
+
+May 11, 2026 4:52:25 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 52.4779981232 Mbps
+May 11, 2026 4:52:28 PM com.streaming.streamingclient.ClientGUI$5 run
+WARNING: Error fetching videos
+javax.net.ssl.SSLHandshakeException: Remote host terminated the handshake
+	at java.base/sun.security.ssl.SSLSocketImpl.handleEOF(SSLSocketImpl.java:1715)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1515)
+	at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1422)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+	at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:426)
+	at com.streaming.streamingclient.ServerConnection.createSocket(ServerConnection.java:33)
+	at com.streaming.streamingclient.ServerConnection.requestVideos(ServerConnection.java:45)
+	at com.streaming.streamingclient.ClientGUI$5.run(ClientGUI.java:218)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: java.io.EOFException: SSL peer shut down incorrectly
+	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:494)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1507)
+	... 7 more
+
+May 11, 2026 4:58:43 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 61.25754344960001 Mbps
+May 11, 2026 5:15:31 PM com.streaming.streamingclient.ClientGUI$4 run
+INFO: Speed measured: 61.9039775664 Mbps

@@ -1,0 +1,20 @@
+May 11, 2026 4:54:56 PM com.streaming.streamingserver.StreamingServer$1 run
+INFO: Starting video generation...
+May 11, 2026 4:54:56 PM com.streaming.streamingserver.StreamingServer$1 run
+INFO: Total videos: 15
+May 11, 2026 4:54:56 PM com.streaming.streamingserver.StreamingServer startServer
+SEVERE: Server error
+java.net.BindException: Address already in use: bind
+	at java.base/sun.nio.ch.Net.bind0(Native Method)
+	at java.base/sun.nio.ch.Net.bind(Net.java:565)
+	at java.base/sun.nio.ch.Net.bind(Net.java:554)
+	at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:636)
+	at java.base/java.net.ServerSocket.bind(ServerSocket.java:389)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:276)
+	at java.base/java.net.ServerSocket.<init>(ServerSocket.java:221)
+	at java.base/javax.net.ssl.SSLServerSocket.<init>(SSLServerSocket.java:134)
+	at java.base/sun.security.ssl.SSLServerSocketImpl.<init>(SSLServerSocketImpl.java:72)
+	at java.base/sun.security.ssl.SSLServerSocketFactoryImpl.createServerSocket(SSLServerSocketFactoryImpl.java:73)
+	at com.streaming.streamingserver.StreamingServer.startServer(StreamingServer.java:58)
+	at com.streaming.streamingserver.StreamingServer.main(StreamingServer.java:38)
+
