@@ -1,0 +1,73 @@
+[START] 2026-05-08 19:36:16 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[END] 2026-05-08 19:36:44 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 32.39 seconds
+[END] 2026-05-08 19:40:11 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 8.65 seconds
+[START] 2026-05-08 19:40:17 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-08 19:40:29 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 14.77 seconds
+[END] 2026-05-08 19:40:34 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 4.76 seconds
+[START] 2026-05-08 22:51:31 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-08 22:51:57 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 29.70 seconds
+[START] 2026-05-08 23:04:42 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-08 23:04:43 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 4.65 seconds
+[START] 2026-05-08 23:09:03 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[START] 2026-05-08 23:40:07 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-08 23:40:08 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-08 23:40:33 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Duration: 27.46 seconds
+[END] 2026-05-08 23:40:33 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 29.03 seconds
+[START] 2026-05-08 23:40:46 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-08 23:40:48 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-08 23:40:57 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Duration: 11.68 seconds
+[START] 2026-05-08 23:41:00 | IP: 127.0.0.1 | Video: Superman-1080p.mkv | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-09 11:18:04 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 11:18:41 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 16.40 seconds
+[END] 2026-05-09 11:18:41 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 16.41 seconds
+[START] 2026-05-09 11:22:03 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-09 11:22:07 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 11:22:26 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Duration: 22.38 seconds
+[END] 2026-05-09 11:22:27 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 26.50 seconds
+[START] 2026-05-09 11:29:45 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[START] 2026-05-09 11:33:01 | IP: 127.0.0.1 | Video: Superman-480p.mp4 | Protocol: UDP | Resolution: 480p
+[END] 2026-05-09 11:33:32 | IP: 127.0.0.1 | Video: Superman-480p.mp4 | Duration: 35.70 seconds
+[START] 2026-05-09 11:40:44 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 11:41:21 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 40.27 seconds
+[END] 2026-05-09 11:41:32 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 4.57 seconds
+[END] 2026-05-09 11:41:32 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 4.57 seconds
+[START] 2026-05-09 11:41:42 | IP: 127.0.0.1 | Video: Superman-480p.mkv | Protocol: UDP | Resolution: 480p
+[START] 2026-05-09 11:42:29 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 11:42:42 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 15.29 seconds
+[START] 2026-05-09 11:42:48 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-09 11:42:52 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 11:43:13 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 27.95 seconds
+[START] 2026-05-09 13:29:30 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 13:29:40 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 13.39 seconds
+[START] 2026-05-09 16:21:19 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 16:22:30 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 5.00 seconds
+[END] 2026-05-09 16:22:30 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 5.00 seconds
+[END] 2026-05-09 16:22:55 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 13.00 seconds
+[END] 2026-05-09 16:22:55 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 13.00 seconds
+[END] 2026-05-09 16:25:44 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 3.00 seconds
+[END] 2026-05-09 16:25:44 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 3.00 seconds
+[START] 2026-05-09 16:25:57 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[START] 2026-05-09 16:33:31 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[START] 2026-05-09 16:36:45 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[START] 2026-05-09 16:39:46 | IP: 127.0.0.1 | Video: Superman-720p.mkv | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-09 16:40:07 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 205.00 seconds
+[START] 2026-05-09 16:46:25 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[START] 2026-05-10 19:27:42 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-10 19:28:04 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 25.00 seconds
+[START] 2026-05-11 11:46:40 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Protocol: RTP/UDP | Resolution: 720p
+[END] 2026-05-11 11:46:49 | IP: 127.0.0.1 | Video: Superman-720p.mp4 | Duration: 11.00 seconds
+[START] 2026-05-11 11:46:52 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[END] 2026-05-11 11:50:14 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 205.00 seconds
+[END] 2026-05-11 11:51:27 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 85.00 seconds
+[END] 2026-05-11 11:51:27 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 85.00 seconds
+[START] 2026-05-11 11:52:47 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[END] 2026-05-11 11:53:08 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 24.00 seconds
+[START] 2026-05-11 12:04:01 | IP: 127.0.0.1 | Video: Superman-360p.mp4 | Protocol: UDP | Resolution: 360p
+[END] 2026-05-11 12:04:09 | IP: 127.0.0.1 | Video: Superman-360p.mp4 | Duration: 11.00 seconds
+[START] 2026-05-11 12:04:13 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: UDP | Resolution: 1080p
+[END] 2026-05-11 12:06:47 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 158.00 seconds
+[START] 2026-05-11 16:59:26 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-11 17:16:14 | IP: 127.0.0.1 | Video: Superman-1080p.avi | Protocol: RTP/UDP | Resolution: 1080p
+[START] 2026-05-11 17:16:19 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Protocol: RTP/UDP | Resolution: 1080p
+[END] 2026-05-11 17:16:43 | IP: 127.0.0.1 | Video: Superman-1080p.avi | Duration: 31.00 seconds
+[END] 2026-05-11 17:16:44 | IP: 127.0.0.1 | Video: Superman-1080p.mp4 | Duration: 27.00 seconds
